@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+node_modules/
+last_uploaded_file*
+*.log
+.system_generated/
+*.db
+*.sqlite3
+db/
